@@ -51,8 +51,8 @@ export default function Home() {
                   <span>Applied ML · tooling</span>
                 </li>
                 <li>
-                  Looking for
-                  <span>Security roles</span>
+                  Open to
+                  <span>Opportunities</span>
                 </li>
                 <li>
                   Based
@@ -191,7 +191,7 @@ export default function Home() {
               padding: 'clamp(26px, 4vw, 48px)',
             }}
           >
-            <h2 style={{ maxWidth: '20ch' }}>If you are hiring for a security role, I would be glad to talk.</h2>
+            <h2 style={{ maxWidth: '20ch' }}>If you are hiring, or think there is a fit, I would be glad to talk.</h2>
             <p className="lede" style={{ marginTop: 12 }}>
               Send a role, a repository, or a problem you are working through. I usually reply within a day.
             </p>

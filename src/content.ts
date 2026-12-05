@@ -3,7 +3,7 @@ export const profile = {
   role: 'Security engineer',
   email: 'shanbhagsuraj@outlook.com',
   location: 'India, Remote',
-  status: 'Open to security roles',
+  status: 'Open to opportunities',
   standfirst:
     'I work on detection and incident response: turning security telemetry into alerts an analyst can act on, and being clear about what each one does and does not prove.',
   intro:
@@ -337,7 +337,7 @@ export const about = {
     'Konkani is my mother tongue, and I also speak Kannada, Hindi, Marathi and English. Growing up between them means most of my life has been spent adjusting to whoever is in the room, which turns out to be decent training for reading instructions carefully.',
     'What I like about security is the patience it asks for: reading logs until a pattern appears, checking whether the evidence really supports the conclusion, and then writing it down so the next person can follow the same path. I would rather be slow and right than quick and vague.',
     'Alongside coursework I spent two years with the National Service Scheme at Presidency University — first as a volunteer, then leading a unit of more than eighty students through camps, community drives and a university-level youth parliament. That work is where most of my experience with people comes from.',
-    'I am looking for my first security role — SOC operations, detection engineering or security research, in India or remote. This is the thing I want to get good at, and I would rather join a team that teaches than pretend to know more than I do.',
+    'I am open to opportunities in security operations, detection engineering or security research, in India or remote. This is the thing I want to get good at, and I would rather join a team that teaches than pretend to know more than I do.',
   ],
   work: [
     {
@@ -414,7 +414,7 @@ export const about = {
       value: 'B.Tech, Computer Science and Technology · Presidency University, Bangalore · 2026',
     },
     { label: 'Languages', value: 'Konkani (native), Kannada, Hindi, Marathi, English' },
-    { label: 'Looking for', value: 'SOC, detection engineering, security research' },
+    { label: 'Open to', value: 'Opportunities across security, detection and applied ML' },
     { label: 'Focus', value: 'Detection engineering, incident investigation' },
     { label: 'Leadership', value: 'NSS Unit Leader · 80+ student volunteers · 2025–2026' },
   ],

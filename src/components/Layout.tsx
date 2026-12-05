@@ -141,7 +141,7 @@ export default function Layout() {
         <div className="shell">
           <div className="footer__grid">
             <div>
-              <h2>Open to security roles.</h2>
+              <h2>Open to opportunities.</h2>
               <a href={`mailto:${profile.email}`} className="footer__mail">
                 {profile.email}
               </a>

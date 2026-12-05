@@ -36,7 +36,7 @@ export default function Contact() {
 
   usePageMeta(
     'Contact — Suraj Laxman Shanbhag',
-    'Email, GitHub, LinkedIn. Open to security engineering and research roles.',
+    'Email, GitHub, LinkedIn. Open to opportunities in security engineering, detection and applied machine learning.',
   )
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {

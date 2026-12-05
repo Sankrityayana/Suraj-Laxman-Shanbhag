@@ -89,7 +89,7 @@ export default function Experience() {
           {professionalExperience.length === 0 ? (
             <div className="exp-empty reveal">
               <p>
-                No professional roles listed yet. I am looking for my first security role — SOC operations,
+                No professional roles listed yet. I am open to opportunities in security operations,
                 detection engineering or security research — and this section will be updated the moment
                 there is something to add.
               </p>
