@@ -28,6 +28,15 @@ export const profile = {
 
 export type Category = 'Security' | 'Machine learning' | 'Tooling'
 
+export type LinkType = 'github' | 'kaggle' | 'demo'
+
+export interface ProjectLink {
+  type: LinkType
+  href: string
+  /** Optional override for the tooltip / screen-reader label. */
+  label?: string
+}
+
 export interface Project {
   slug: string
   num: string
@@ -46,6 +55,8 @@ export interface Project {
   outcomes?: string[]
   limitations?: string
   learned: string
+  /** Icon links shown on the project page. */
+  links?: ProjectLink[]
   link?: string
   keywords?: string[]
 }
@@ -131,6 +142,12 @@ export const projects: Project[] = [
       'This is an educational, single-endpoint lab rather than a production SOC deployment. Query-level validation and the investigation records are documented; some scheduled alert generation, incident creation and correlation behaviour is still to be observed under live conditions.',
     learned:
       'Working through the lab changed how carefully I write about detection. "It detects X" is a claim; "the query returns the expected records and the rule is enabled" is something I can stand behind, and being precise about that difference is part of doing the job well.',
+    links: [
+      {
+        type: 'github',
+        href: 'https://github.com/Sankrityayana/microsoft-sentinel-threat-detection-lab',
+      },
+    ],
     link: 'https://github.com/Sankrityayana/microsoft-sentinel-threat-detection-lab',
     keywords: [
       'SOC Analyst',
@@ -206,6 +223,17 @@ export const projects: Project[] = [
       'The dataset is 92.9% attack traffic, which no real network resembles, so every precision figure is a projection rather than a measurement. CICIoT2023 supplies 81% of the rows, so this is largely an IoT-traffic model. The main analysis uses a random split; the group-split result is reported as a correction rather than as the primary analysis. There are no timestamps, so time-to-detect cannot be measured.',
     learned:
       'The number I was proudest of turned out to be the least informative thing in the notebook. PR-AUC 0.998 told me the model could rank; it did not tell me the ranking was useful, because 92.9% of the data was attack traffic and the top of the list was a single family. The habit I want to keep is asking what a metric would look like if the model were useless, before I quote it.',
+    links: [
+      {
+        type: 'github',
+        href: 'https://github.com/Sankrityayana/kaggle-one-attack-family',
+      },
+      {
+        type: 'kaggle',
+        href: 'https://www.kaggle.com/code/surajshanbhag15/pr-auc-0-998-and-it-only-detects-one-attack-family',
+        label: 'Kaggle notebook — PR-AUC 0.998, and It Only Detects One Attack Family',
+      },
+    ],
     link: 'https://github.com/Sankrityayana/kaggle-one-attack-family',
     keywords: [
       'Model Evaluation',

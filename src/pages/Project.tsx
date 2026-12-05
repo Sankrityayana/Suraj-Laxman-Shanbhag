@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
+import { ProjectLinks } from '../components/ProjectLinks'
 import { projects } from '../content'
 import { usePageMeta } from '../lib/seo'
 import NotFound from './NotFound'
@@ -38,12 +39,9 @@ export default function Project() {
             {project.summary}
           </p>
 
+          <ProjectLinks links={project.links} />
+
           <div className="hero__actions">
-            {project.link && (
-              <a href={project.link} target="_blank" rel="noreferrer" className="btn btn--primary">
-                View repository ↗
-              </a>
-            )}
             <Link to="/work" className="btn">
               All projects
             </Link>
