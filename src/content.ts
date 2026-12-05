@@ -18,6 +18,7 @@ export const profile = {
     },
   ],
   currently: [
+    { when: 'Dec', what: 'One Attack Family — SOC alert-budget analysis' },
     { when: 'Nov', what: 'Microsoft Sentinel detection lab' },
     { when: 'Oct', what: 'Threat intelligence and phishing workbench' },
     { when: 'Sep', what: 'MailTrace — email threat analysis' },
@@ -148,6 +149,78 @@ export const projects: Project[] = [
       'Azure Log Analytics',
       'Security Monitoring',
       'Alert Triage',
+    ],
+  },
+  {
+    slug: 'one-attack-family',
+    num: '02',
+    title: 'One Attack Family — intrusion detection under a SOC alert budget',
+    category: 'Machine learning',
+    year: '2026',
+    role: 'Analysis and modelling',
+    summary:
+      'A detector on 1.11M network flows that scores PR-AUC 0.998 — and catches exactly one attack family once you measure it at the number of alerts an analyst can actually read.',
+    meta: [
+      { label: 'Role', value: 'Analysis and modelling' },
+      { label: 'Year', value: '2026' },
+      { label: 'Type', value: 'Applied ML study' },
+      { label: 'Status', value: 'Published' },
+    ],
+    figures: [
+      { value: '0.998', label: 'PR-AUC on 1.11M flows' },
+      { value: '3,344', label: 'Alerts read at the budget' },
+      { value: '0', label: 'Of 1,624 severe attacks caught' },
+      { value: '81.5%', label: 'Of the queue before ransomware' },
+    ],
+    overview:
+      'Every detection write-up ends with a number. This one starts by asking what the number would have to be for the system to be worth running. I took 1,114,705 network flows from SUMO — five public intrusion-detection benchmarks merged into one schema — built a detector, and then measured it the way a SOC would: not at a probability threshold, but at a fixed number of alerts an analyst can actually read. The threshold turned out to be the wrong knob, and the headline score turned out to describe one attack family.',
+    steps: [
+      'Profiled the dataset first: 1,114,705 flows across 11 traffic features, 15 attack families and 69 fine labels, with 92.9% of rows labelled as attacks and the file grouped in class blocks rather than shuffled.',
+      'Split 70/30, stratified by family and shuffled, then trained a majority-class baseline to see what accuracy alone would report: 92.9%, with 23,845 false alarms and nothing detected.',
+      'Moved from a linear model to gradient-boosted trees on log-transformed features, with the protocol code one-hot encoded and a missing-value indicator added for the two rate columns that divide by flow duration.',
+      'Replaced the 0.5 threshold with an alert budget: ranked every flow by attack probability and measured recall and false-positive rate at 10 to 2,000 alerts per 10,000 flows.',
+      'Re-derived precision at realistic attack prevalence from the measured true- and false-positive rates, without retraining or resampling, since precision depends on how common attacks are and not only on the model.',
+      'Broke the queue down by attack family and by severity, then audited the split with GroupShuffleSplit on capture session to see how much of the score came from near-duplicate flows across train and test.',
+    ],
+    skills: [
+      'Model evaluation',
+      'Imbalanced classification',
+      'Base-rate analysis',
+      'Leakage detection',
+      'Alert triage design',
+      'Gradient boosting',
+      'Python',
+      'scikit-learn',
+      'pandas',
+      'matplotlib',
+      'Network flow analysis',
+    ],
+    outcomes: [
+      'PR-AUC 0.998 and 95.4% accuracy, measured against a 92.9% majority-class baseline.',
+      'At 100 alerts per 10,000 flows, all 3,344 alerts were a single family; none of the 1,624 ransomware, theft, malware and backdoor attacks reached the queue.',
+      'Queue depth for half of a family: botnet 6.3%, DDoS 32.1%, ransomware 81.5% — the queue orders by abundance, not by severity.',
+      'Precision at a 1% attack rate: 46.8% at 80% recall, 13.2% at 90%, 4.9% at 95%.',
+      'Under a group split rather than a random one, missed attacks rose from 3,938 to 21,233 while PR-AUC moved by 0.008.',
+    ],
+    limitations:
+      'The dataset is 92.9% attack traffic, which no real network resembles, so every precision figure is a projection rather than a measurement. CICIoT2023 supplies 81% of the rows, so this is largely an IoT-traffic model. The main analysis uses a random split; the group-split result is reported as a correction rather than as the primary analysis. There are no timestamps, so time-to-detect cannot be measured.',
+    learned:
+      'The number I was proudest of turned out to be the least informative thing in the notebook. PR-AUC 0.998 told me the model could rank; it did not tell me the ranking was useful, because 92.9% of the data was attack traffic and the top of the list was a single family. The habit I want to keep is asking what a metric would look like if the model were useless, before I quote it.',
+    link: 'https://github.com/Sankrityayana/kaggle-one-attack-family',
+    keywords: [
+      'Model Evaluation',
+      'PR-AUC',
+      'Intrusion Detection',
+      'Network Security',
+      'SOC',
+      'Alert Triage',
+      'Class Imbalance',
+      'Base Rate',
+      'Data Leakage',
+      'Machine Learning',
+      'scikit-learn',
+      'Network Flows',
+      'Threat Detection',
     ],
   },
 ]
@@ -337,9 +410,9 @@ export const about = {
 }
 
 export const colophon = {
-  updated: 'Last updated 2 December 2026',
+  updated: 'Last updated 5 December 2026',
   type: 'Set in Instrument Serif, Schibsted Grotesk and IBM Plex Mono.',
   build: 'Built with React and Vite.',
   privacy: 'No cookies, no analytics, no third-party fonts.',
-  note: 'One project documented in detail. Others are in progress and will be added as they are ready.',
+  note: 'Two projects documented in detail. Others are in progress and will be added as they are ready.',
 }
