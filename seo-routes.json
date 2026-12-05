@@ -1,0 +1,50 @@
+[
+  {
+    "path": "/",
+    "title": "Suraj Laxman Shanbhag — security engineer",
+    "description": "Detection engineering and security tooling. Two projects documented in detail, described honestly — a Microsoft Sentinel SOC lab and an intrusion-detection study on 1.11M network flows.",
+    "image": "/og.png"
+  },
+  {
+    "path": "/work",
+    "title": "Work — Suraj Laxman Shanbhag",
+    "description": "Two projects, both about what the evidence supports: a Microsoft Sentinel SOC lab and an intrusion-detection study on 1.11M network flows.",
+    "image": "/og.png"
+  },
+  {
+    "path": "/work/one-attack-family",
+    "title": "One Attack Family — intrusion detection under a SOC alert budget",
+    "description": "A detector on 1.11M network flows scores PR-AUC 0.998 and catches exactly one attack family at a realistic SOC alert budget.",
+    "image": "/og/one-attack-family.png"
+  },
+  {
+    "path": "/work/sentinel-detection-lab",
+    "title": "Microsoft Sentinel Threat Detection & Incident Investigation Lab",
+    "description": "An Azure SOC lab: Windows telemetry in Microsoft Sentinel, eight KQL hunting queries, three scheduled detections and six investigations.",
+    "image": "/og/sentinel-detection-lab.png"
+  },
+  {
+    "path": "/about",
+    "title": "About — Suraj Laxman Shanbhag",
+    "description": "Security engineer working on detection engineering, incident investigation and applied machine learning. Based in Karnataka, India.",
+    "image": "/og.png"
+  },
+  {
+    "path": "/experience",
+    "title": "Experience — Suraj Laxman Shanbhag",
+    "description": "Detection engineering, security tooling and two years leading a National Service Scheme unit of more than eighty students.",
+    "image": "/og.png"
+  },
+  {
+    "path": "/research",
+    "title": "Research — Suraj Laxman Shanbhag",
+    "description": "Write-ups and research notes on detection engineering and applied machine learning for security.",
+    "image": "/og.png"
+  },
+  {
+    "path": "/contact",
+    "title": "Contact — Suraj Laxman Shanbhag",
+    "description": "Open to security roles in SOC operations, detection engineering and security research. India or remote.",
+    "image": "/og.png"
+  }
+]
