@@ -143,9 +143,9 @@ export default function About() {
           </div>
 
           <p className="label" style={{ marginTop: 18, textTransform: 'none', letterSpacing: '0.02em' }}>
-            The Sentinel lab is written up in full.{' '}
+            The Sentinel lab and One Attack Family are written up in full.{' '}
             <Link to="/work" style={{ color: 'var(--indigo)' }}>
-              Read it
+              Read them
             </Link>
           </p>
         </div>

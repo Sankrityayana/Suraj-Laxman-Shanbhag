@@ -377,6 +377,11 @@ export const about = {
       href: 'https://github.com/Sankrityayana/microsoft-sentinel-threat-detection-lab',
     },
     {
+      name: 'One Attack Family',
+      note: 'Intrusion detection on 1.11M flows · PR-AUC 0.998, one attack family caught',
+      href: 'https://github.com/Sankrityayana/kaggle-one-attack-family',
+    },
+    {
       name: 'MailTrace',
       note: 'AI-assisted email threat detection and forensic analysis',
       href: 'https://github.com/Sankrityayana/MailTrace-AI-Assisted-Email-Threat-Detection-and-Forensic-Analysis-Platform',
