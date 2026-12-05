@@ -10,13 +10,23 @@ export function GitHubIcon() {
   )
 }
 
-/** Kaggle — drawn as a K monogram; the tooltip names the service. */
+/** Kaggle — the lowercase k mark, traced to match the brand asset. */
 export function KaggleIcon() {
   return (
-    <svg {...common} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M4.4 2.4v11.2" />
-      <path d="M12 2.6 5.9 9" />
-      <path d="M6.6 8.1 12.2 13.4" />
+    <svg
+      width={18}
+      height={18}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M7.9 3.7V20" />
+      <path d="M16.3 4.9 9 12.4" />
+      <path d="M9.3 11.3 17 20.1" />
     </svg>
   )
 }
