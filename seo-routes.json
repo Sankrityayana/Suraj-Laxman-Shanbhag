@@ -2,49 +2,49 @@
   {
     "path": "/",
     "title": "Suraj Laxman Shanbhag — security engineer",
-    "description": "Detection engineering and security tooling. Two projects documented in detail, described honestly — a Microsoft Sentinel SOC lab and an intrusion-detection study on 1.11M network flows.",
+    "description": "Detection engineering and security tooling. Two projects documented in detail, described honestly.",
     "image": "/og.png"
   },
   {
     "path": "/work",
     "title": "Work — Suraj Laxman Shanbhag",
-    "description": "Two projects, both about what the evidence supports: a Microsoft Sentinel SOC lab and an intrusion-detection study on 1.11M network flows.",
+    "description": "Security, machine learning and tooling projects, with the numbers that decided them.",
     "image": "/og.png"
   },
   {
     "path": "/work/one-attack-family",
-    "title": "One Attack Family — intrusion detection under a SOC alert budget",
-    "description": "A detector on 1.11M network flows scores PR-AUC 0.998 and catches exactly one attack family at a realistic SOC alert budget.",
+    "title": "One Attack Family — intrusion detection under a SOC alert budget — Machine learning project — Suraj Laxman Shanbhag",
+    "description": "A detector on 1.11M network flows that scores PR-AUC 0.998 — and catches exactly one attack family once you measure it at the number of alerts an analyst can actually read.",
     "image": "/og/one-attack-family.png"
   },
   {
     "path": "/work/sentinel-detection-lab",
-    "title": "Microsoft Sentinel Threat Detection & Incident Investigation Lab",
-    "description": "An Azure SOC lab: Windows telemetry in Microsoft Sentinel, eight KQL hunting queries, three scheduled detections and six investigations.",
+    "title": "Microsoft Sentinel Threat Detection & Incident Investigation Lab — Security project — Suraj Laxman Shanbhag",
+    "description": "An Azure-based SOC lab: Windows security telemetry collected in Microsoft Sentinel, eight KQL hunting queries, three scheduled detections, and six investigations documented.",
     "image": "/og/sentinel-detection-lab.png"
   },
   {
     "path": "/about",
-    "title": "About — Suraj Laxman Shanbhag",
-    "description": "Security engineer working on detection engineering, incident investigation and applied machine learning. Based in Karnataka, India.",
+    "title": "About Suraj Laxman Shanbhag — security engineer",
+    "description": "Suraj Laxman Shanbhag is a security engineer from Karwar, Karnataka — a 2026 B.Tech graduate of Presidency University, Bangalore — working on detection, incident investigation and applied machine learning for security.",
     "image": "/og.png"
   },
   {
     "path": "/experience",
     "title": "Experience — Suraj Laxman Shanbhag",
-    "description": "Detection engineering, security tooling and two years leading a National Service Scheme unit of more than eighty students.",
+    "description": "Professional and leadership experience, including NSS Unit Leader at Presidency University, Bengaluru.",
     "image": "/og.png"
   },
   {
     "path": "/research",
     "title": "Research — Suraj Laxman Shanbhag",
-    "description": "Write-ups and research notes on detection engineering and applied machine learning for security.",
+    "description": "Papers, preprints and write-ups. Nothing published yet — the shelf is honest about it.",
     "image": "/og.png"
   },
   {
     "path": "/contact",
     "title": "Contact — Suraj Laxman Shanbhag",
-    "description": "Open to security roles in SOC operations, detection engineering and security research. India or remote.",
+    "description": "Email, GitHub, LinkedIn. Open to security engineering and research roles.",
     "image": "/og.png"
   }
 ]

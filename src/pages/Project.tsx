@@ -10,7 +10,7 @@ export default function Project() {
 
   usePageMeta(
     project
-      ? `${project.title} — SOC / SIEM project — Suraj Laxman Shanbhag`
+      ? `${project.title} — ${project.category} project — Suraj Laxman Shanbhag`
       : 'Not found — Suraj Laxman Shanbhag',
     project?.summary ?? 'That page does not exist.',
   )
