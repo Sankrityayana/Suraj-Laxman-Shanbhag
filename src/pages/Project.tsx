@@ -41,12 +41,6 @@ export default function Project() {
 
           <ProjectLinks links={project.links} />
 
-          <div className="hero__actions">
-            <Link to="/work" className="btn">
-              All projects
-            </Link>
-          </div>
-
           <dl className="meta-grid">
             {project.meta.map((item) => (
               <div key={item.label}>
