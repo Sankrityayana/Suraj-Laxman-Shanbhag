@@ -16,11 +16,11 @@ const DIST = 'dist'
 const base = readFileSync(join(DIST, 'index.html'), 'utf8')
 const routes = JSON.parse(readFileSync('seo-routes.json', 'utf8'))
 
-// Guard: every project slug in content.ts must have a route entry, or a new
-// project would silently ship with the homepage's preview card.
+// Guard: every slug in content.ts — project or blog post — must have a route
+// entry, or it would silently ship with the homepage's preview card.
 const slugs = [...readFileSync('src/content.ts', 'utf8').matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1])
 const paths = new Set(routes.map((r) => r.path))
-const missing = slugs.filter((s) => !paths.has(`/work/${s}`))
+const missing = slugs.filter((s) => !paths.has(`/work/${s}`) && !paths.has(`/blog/${s}`))
 if (missing.length) {
   console.error(`prerender: no meta for project slug(s): ${missing.join(', ')}`)
   process.exit(1)

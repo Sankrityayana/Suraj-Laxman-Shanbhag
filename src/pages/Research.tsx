@@ -1,12 +1,14 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { papers } from '../content'
 import { PageHead } from '../components/bits'
 import { usePageMeta } from '../lib/seo'
 
 export default function Research() {
+  const [expanded, setExpanded] = useState(false)
   usePageMeta(
     'Research — Suraj Laxman Shanbhag',
-    'Papers, preprints and write-ups. Nothing published yet — the shelf is honest about it.',
+    'Papers, preprints and write-ups — published work and what the results actually showed.',
   )
 
   return (
@@ -14,7 +16,7 @@ export default function Research() {
       <PageHead
         eyebrow="Research"
         title={<>Papers, preprints and write-ups.</>}
-        lede="Write-ups on the research side of the work: datasets, evaluation choices, and what the results actually showed."
+        lede="Published work and write-ups from the research side: the dataset, the evaluation choices, and what the results actually showed."
       />
 
       <section style={{ paddingBottom: 'clamp(40px, 6vw, 80px)' }}>
@@ -42,22 +44,53 @@ export default function Research() {
           ) : (
             <div className="index">
               {papers.map((paper) => (
-                <div className="paper" key={paper.title}>
+                <article className="paper" key={paper.title}>
                   <div className="paper__top">
-                    <span className="label">{paper.status}</span>
-                    <span className="label">
-                      {paper.venue} · {paper.year}
+                    <span className="paper__status">
+                      <span className="paper__dot" aria-hidden="true" />
+                      {paper.status}
                     </span>
+                    <span className="paper__year">{paper.year}</span>
                   </div>
+
                   <h3>{paper.title}</h3>
-                  <p className="paper__authors">{paper.authors}</p>
-                  <p className="paper__abstract">{paper.abstract}</p>
+                  <p className="paper__venue">{paper.venue}</p>
+
+                  <p className="paper__authors">
+                    {paper.authors.split(', ').map((name, i, all) => (
+                      <span key={name}>
+                        {name}
+                        {i < all.length - 1 && <span className="paper__sep">, </span>}
+                      </span>
+                    ))}
+                  </p>
+
+                  <div className="paper__rule" />
+
+                  <p className={`paper__abstract${expanded ? ' is-open' : ''}`}>{paper.abstract}</p>
+                  <button
+                    type="button"
+                    className="paper__toggle"
+                    onClick={() => setExpanded((v) => !v)}
+                    aria-expanded={expanded}
+                  >
+                    {expanded ? 'Show less' : 'Read the abstract'}
+                  </button>
+
+                  {paper.results && paper.results.length > 0 && (
+                    <ul className="paper__results">
+                      {paper.results.map((r) => (
+                        <li key={r}>{r}</li>
+                      ))}
+                    </ul>
+                  )}
+
                   {paper.link && (
                     <a href={paper.link} target="_blank" rel="noreferrer" className="paper__link">
-                      Read ↗
+                      Read the paper ↗
                     </a>
                   )}
-                </div>
+                </article>
               ))}
             </div>
           )}

@@ -46,5 +46,17 @@
     "title": "Contact — Suraj Laxman Shanbhag",
     "description": "Email, GitHub, LinkedIn. Open to opportunities in security engineering, detection and applied machine learning.",
     "image": "/og.png"
+  },
+  {
+    "path": "/blog",
+    "title": "Blog — Suraj Laxman Shanbhag",
+    "description": "Notes on detection engineering, incident investigation and building security tools that explain themselves.",
+    "image": "/og.png"
+  },
+  {
+    "path": "/blog/documenting-the-analyst-decision",
+    "title": "Document the analyst decision, not just the alert — Suraj Laxman Shanbhag",
+    "description": "An alert says something fired. A case record says what the evidence supported, what it did not, and what a person decided to do about it.",
+    "image": "/og.png"
   }
 ]

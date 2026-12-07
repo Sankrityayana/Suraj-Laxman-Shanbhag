@@ -261,10 +261,24 @@ export interface Paper {
   status: 'Published' | 'Preprint' | 'In progress'
   link?: string
   abstract: string
+  results?: string[]
 }
 
-/** Empty until the first write-up is ready. */
-export const papers: Paper[] = []
+export const papers: Paper[] = [
+  {
+    title:
+      'PIB Multilingual Video Platform: AI-Driven Automated Press Release to Video Generation System',
+    authors:
+      'Aryan Mishra, Dr. Srabana Pramanik, Chitrangi Bhatnagar, Suraj Laxman Shanbhag',
+    venue:
+      'ICETEMS 2023 — 3rd International Conference on Emerging Trends in Engineering and Medical Sciences',
+    year: '2023',
+    status: 'Published',
+    results: ['85% faster workflow', '4.2 MOS voice rating', '14 Indian languages'],
+    abstract:
+      'Government press releases are text-only, which leaves out multilingual, low-literacy and accessibility-first audiences. This paper describes a fully offline pipeline that turns a PIB release into a multilingual video brief: document processing tuned to the release format, hybrid summarisation into a conversational script, persona-based speech synthesis, and timeline-synchronised rendering. Nothing calls an external API, so there is no recurring cost and no data leaves the machine. Reported results: production workflow time 85% shorter, voice clarity 4.2 MOS on human rating, and verified output in 14 Indian languages.',
+  },
+]
 
 export interface Experience {
   role: string
@@ -449,3 +463,32 @@ export const colophon = {
   privacy: 'No cookies, no analytics, no third-party fonts.',
   note: 'Two projects documented in detail. Others are in progress and will be added as they are ready.',
 }
+
+export interface Post {
+  slug: string
+  title: string
+  date: string
+  readingTime: string
+  summary: string
+  tags: string[]
+  body: string[]
+}
+
+export const posts: Post[] = [
+  {
+    slug: 'documenting-the-analyst-decision',
+    title: 'Document the analyst decision, not just the alert',
+    date: '2026-12-07',
+    readingTime: '4 min read',
+    summary:
+      'An alert says something fired. A case record says what the evidence supported, what it did not, and what a person decided to do about it. Only the second one is useful six weeks later.',
+    tags: ['Detection engineering', 'SOC'],
+    body: [
+      'Most detection write-ups stop at the query. Here is the rule, here is the threshold, here is the screenshot of it firing. That is the easy half, and it is the half that ages badly. Six weeks later nobody can tell you whether the alert was a true positive, whether it was closed as benign, or whether it was closed because someone was busy.',
+      'The Sentinel lab I built has eight KQL hunting queries, three scheduled detections and six case records. The counts are not the point. The point is that every one of those six cases ends with a written decision: what fired, what the surrounding events showed, what I could not establish from the telemetry available, and what I did next. Where the evidence was ambiguous, the record says so rather than rounding it to a confident answer.',
+      'Writing the decision down changes the detection itself. A rule that produces three alerts a week and no actionable decisions is noise, and you only find that out when you force yourself to write what an analyst would do with each one. Two of my scheduled detections were retuned after the case records showed they were firing on activity the environment does anyway — local group enumeration during software installs was the clearest example.',
+      'The same discipline applies to tooling. MailTrace and the phishing workbench both end in a report that states what the evidence supports and what it does not: an SPF failure is a fact about a sending domain, not proof of who sent the mail or why. A tool that blurs that line is worse than no tool, because it hands an analyst a conclusion they did not earn.',
+      'If you are building a detection portfolio, the queries are the cheap part. The case records are what an interviewer can actually probe, because they show judgment under incomplete information — which is the whole job.',
+    ],
+  },
+]

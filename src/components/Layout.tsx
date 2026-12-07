@@ -4,6 +4,7 @@ import { colophon, profile } from '../content'
 
 const links = [
   { to: '/', label: 'Home' },
+  { to: '/blog', label: 'Blog' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ]
@@ -157,6 +158,7 @@ export default function Layout() {
                 </li>
                 <li>
                   <Link to="/research">Research Papers</Link>
+                  <Link to="/blog">Blog</Link>
                 </li>
                 <li>
                   <Link to="/experience">Experience</Link>
