@@ -348,10 +348,11 @@ export const about = {
   intro:
     'I am Suraj Laxman Shanbhag. I come from Karwar, a coastal town in Karnataka, and I graduated in 2026 with a B.Tech in Computer Science and Technology from Presidency University, Bangalore.',
   paragraphs: [
-    'Konkani is my mother tongue, and I also speak Kannada, Hindi, Marathi and English. Growing up between them means most of my life has been spent adjusting to whoever is in the room, which turns out to be decent training for reading instructions carefully.',
+    'I am a co-author on a paper published at ICETEMS 2023 — PIB Multilingual Video Platform: AI-Driven Automated Press Release to Video Generation System — which built a fully offline pipeline that turns government press releases into multilingual video briefs across 14 Indian languages. No external APIs, so no recurring cost and nothing leaving the machine.',
     'What I like about security is the patience it asks for: reading logs until a pattern appears, checking whether the evidence really supports the conclusion, and then writing it down so the next person can follow the same path. I would rather be slow and right than quick and vague.',
-    'Alongside coursework I spent two years with the National Service Scheme at Presidency University — first as a volunteer, then leading a unit of more than eighty students through camps, community drives and a university-level youth parliament. That work is where most of my experience with people comes from.',
-    'I am open to opportunities in security operations, detection engineering or security research, in India or remote. This is the thing I want to get good at, and I would rather join a team that teaches than pretend to know more than I do.',
+    'Konkani is my mother tongue, and I also speak Kannada, Hindi, Marathi and English. That matters more than it sounds: a lot of the material a security team has to read, and a lot of the people it has to explain itself to, do not arrive in English first.',
+    'Alongside coursework I spent two years with the National Service Scheme at Presidency University — first as a volunteer, then leading a unit of more than eighty students through camps, community drives and a university-level youth parliament.',
+    'I am looking for a security analyst or detection engineering role in India or remote, starting immediately. This is the thing I want to get good at, and I want a team that reviews my work properly rather than one that leaves me alone with it.',
   ],
   work: [
     {
