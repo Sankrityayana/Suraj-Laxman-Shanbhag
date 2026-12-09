@@ -4,7 +4,7 @@ import { FeaturedProject, WorkCard } from '../components/bits'
 import { usePageMeta } from '../lib/seo'
 
 const stats = [
-  { value: '02', label: 'Projects documented' },
+  { value: '03', label: 'Projects documented' },
   { value: '08', label: 'KQL hunting queries' },
   { value: '03', label: 'Scheduled detections' },
   { value: '06', label: 'Case records' },
@@ -78,7 +78,7 @@ export default function Home() {
           <div className="reveal" style={{ marginBottom: 26 }}>
             <span className="label">Selected work</span>
             <h2 style={{ marginTop: 12, maxWidth: '20ch' }}>
-              A SOC lab, and a detector measured honestly.
+              A SOC lab, a detector, and a retrieval system, each measured honestly.
             </h2>
           </div>
 

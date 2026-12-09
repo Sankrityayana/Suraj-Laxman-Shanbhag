@@ -158,6 +158,8 @@ export default function Layout() {
                 </li>
                 <li>
                   <Link to="/research">Research Papers</Link>
+                </li>
+                <li>
                   <Link to="/blog">Blog</Link>
                 </li>
                 <li>

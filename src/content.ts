@@ -343,10 +343,14 @@ export const papers: Paper[] = [
     authors:
       'Aryan Mishra, Dr. Srabana Pramanik, Chitrangi Bhatnagar, Suraj Laxman Shanbhag',
     venue:
-      'ICETEMS 2023 — 3rd International Conference on Emerging Trends in Engineering and Medical Sciences',
-    year: '2023',
+      'ICETEMS 2026 — 3rd International Conference on Emerging Trends in Engineering and Medical Sciences',
+    year: '2026',
     status: 'Published',
-    results: ['85% faster workflow', '4.2 MOS voice rating', '14 Indian languages'],
+    results: [
+      'Reported in the paper: 85% faster workflow',
+      'Reported in the paper: 4.2 MOS voice rating',
+      'Verified output in 14 Indian languages',
+    ],
     abstract:
       'Government press releases are text-only, which leaves out multilingual, low-literacy and accessibility-first audiences. This paper describes a fully offline pipeline that turns a PIB release into a multilingual video brief: document processing tuned to the release format, hybrid summarisation into a conversational script, persona-based speech synthesis, and timeline-synchronised rendering. Nothing calls an external API, so there is no recurring cost and no data leaves the machine. Reported results: production workflow time 85% shorter, voice clarity 4.2 MOS on human rating, and verified output in 14 Indian languages.',
   },
@@ -420,7 +424,7 @@ export const about = {
   intro:
     'I am Suraj Laxman Shanbhag. I come from Karwar, a coastal town in Karnataka, and I graduated in 2026 with a B.Tech in Computer Science and Technology from Presidency University, Bangalore.',
   paragraphs: [
-    'I am a co-author on a paper published at ICETEMS 2023 — PIB Multilingual Video Platform: AI-Driven Automated Press Release to Video Generation System — which built a fully offline pipeline that turns government press releases into multilingual video briefs across 14 Indian languages. No external APIs, so no recurring cost and nothing leaving the machine.',
+    'I am a co-author on a paper published at ICETEMS 2026 — PIB Multilingual Video Platform: AI-Driven Automated Press Release to Video Generation System — which built a fully offline pipeline that turns government press releases into multilingual video briefs across 14 Indian languages. No external APIs, so no recurring cost and nothing leaving the machine.',
     'What I like about security is the patience it asks for: reading logs until a pattern appears, checking whether the evidence really supports the conclusion, and then writing it down so the next person can follow the same path. I would rather be slow and right than quick and vague.',
     'Konkani is my mother tongue, and I also speak Kannada, Hindi, Marathi and English. That matters more than it sounds: a lot of the material a security team has to read, and a lot of the people it has to explain itself to, do not arrive in English first.',
     'Alongside coursework I spent two years with the National Service Scheme at Presidency University — first as a volunteer, then leading a unit of more than eighty students through camps, community drives and a university-level youth parliament.',
