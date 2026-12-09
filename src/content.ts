@@ -530,7 +530,7 @@ export const about = {
 }
 
 export const colophon = {
-  updated: 'Last updated 5 December 2026',
+  updated: 'Last updated 9 December 2026',
   type: 'Set in Instrument Serif, Schibsted Grotesk and IBM Plex Mono.',
   build: 'Built with React and Vite.',
   privacy: 'No cookies, no analytics, no third-party fonts.',
