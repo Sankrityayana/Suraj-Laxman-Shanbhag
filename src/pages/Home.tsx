@@ -13,7 +13,7 @@ const stats = [
 export default function Home() {
   usePageMeta(
     `${profile.name} — security engineer`,
-    'Detection engineering and security tooling. Two projects documented in detail, described honestly.',
+    'Detection engineering and security tooling. Three projects documented in detail, described honestly.',
   )
 
   return (

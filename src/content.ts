@@ -251,6 +251,78 @@ export const projects: Project[] = [
       'Threat Detection',
     ],
   },
+  {
+    slug: 'rag-from-scratch',
+    num: '03',
+    title: 'Build Your First RAG System From Scratch',
+    category: 'Machine learning',
+    year: '2026',
+    role: 'Sole developer',
+    summary:
+      'A document question-answering system built without a framework — chunking, TF-IDF, cosine search and a vector store written by hand — then evaluated on 13 questions, including the ones it is supposed to fail.',
+    meta: [
+      { label: 'Role', value: 'Sole developer' },
+      { label: 'Year', value: '2026' },
+      { label: 'Type', value: 'Retrieval system' },
+      { label: 'Status', value: 'Complete' },
+    ],
+    figures: [
+      { value: '10/10', label: 'hit@4 at rank 1' },
+      { value: '2/2', label: 'Unanswerable questions refused' },
+      { value: '87', label: 'Tests, 100% branch coverage' },
+      { value: '700', label: 'Characters per chunk, measured' },
+    ],
+    overview:
+      'Retrieval-augmented generation frameworks hide the parts that decide whether the answers are any good: how the text is cut up, how similarity is scored, and what happens when the corpus does not contain the answer at all. I built each stage myself — loader, chunker, TF-IDF vectorizer, cosine vector store, extractive generator — so I could explain every number, and then wrote an evaluation before tuning any of it. The system runs on numpy alone.',
+    steps: [
+      'Wrote a loader that reads markdown and plain text, rejects binary and oversized files, resolves every path so a symlink cannot escape the documents folder, and strips control and zero-width characters before anything reaches the index.',
+      'Built a paragraph-first chunker: split on blank lines, fall back to sentence boundaries, hard-split text that has no punctuation at all, carry whole sentences into the next chunk as overlap, and stream paragraphs so a large document never holds every unit in memory.',
+      'Implemented TF-IDF from scratch — tokenising, stopwords with an exemption for KQL operators that read as English function words, document frequency, smoothed idf, sublinear term frequency, and L2 normalisation so a dot product is already a cosine.',
+      'Wrote a vector store that keeps the matrix, the chunk metadata and the vocabulary together, so a question is always scored against the vocabulary the corpus was built with rather than a silently different one.',
+      'Added extractive answer generation that selects sentences from the retrieved passages and cites the chunk each came from, plus a coverage check that refuses questions the corpus does not answer instead of answering them anyway.',
+      'Built a 13-question evaluation covering retrieval, refusal on two unanswerable questions, and one paraphrase deliberately included to fail, then used it to choose the chunk size instead of picking one that sounded reasonable.',
+    ],
+    skills: [
+      'Python',
+      'NumPy',
+      'TF-IDF',
+      'Information retrieval',
+      'Retrieval evaluation',
+      'pytest',
+      'Chunking strategy',
+      'Vector search',
+    ],
+    outcomes: [
+      'hit@4 10/10 on the answerable questions, every one at rank 1; refusals 2/2 correct; 13/13 questions behave as designed.',
+      'Chunk-size sweep at 400, 700 and 1,200 characters: 400 and 700 tie at 10/10 and 2/2, while 1,200 breaks refusal (0/2) because larger chunks contain more of the question\'s words. 700 kept.',
+      '87 tests and 100% branch coverage on the core modules, with a memory regression test that fails if paragraphs are materialised again (5.5 MB to 0.4 MB on a 2.5 MB document).',
+      'A heading leaked into answers through the chunk overlap while every test passed; found by reading the CLI output, then fixed with a test on both sides.',
+      'The refusal threshold came from measurement, not a guess: answerable questions score 0.57 to 1.00 on idf-weighted coverage, unanswerable ones 0.40.',
+    ],
+    limitations:
+      'TF-IDF matches words, not meaning: "how do I stop an intrusion spreading" does not find "containment", and the evaluation records that as an expected miss rather than hiding it. Answers are selected sentences, not written prose. No PDF support. Sentence splitting assumes Latin punctuation, so Devanagari and CJK documents chunk at character offsets. The refusal threshold is calibrated at 700-character chunks, so changing the chunk size means re-measuring it.',
+    learned:
+      'Two things I would not have predicted. Chunk size is not a matter of taste: 400 and 700 characters performed identically while 1,200 quietly broke refusal behaviour, which no amount of reading about chunking would have told me. And a green test suite does not mean correct output — the answers contained raw markdown headings for several commits while every test passed, because the tests checked structure and I had not read what a user actually sees.',
+    links: [
+      {
+        type: 'github',
+        href: 'https://github.com/Sankrityayana/rag-from-scratch',
+      },
+    ],
+    link: 'https://github.com/Sankrityayana/rag-from-scratch',
+    keywords: [
+      'RAG',
+      'Retrieval Augmented Generation',
+      'Information Retrieval',
+      'TF-IDF',
+      'Cosine Similarity',
+      'Vector Search',
+      'Chunking',
+      'Evaluation',
+      'Python',
+      'NumPy',
+    ],
+  },
 ]
 
 export interface Paper {
@@ -462,7 +534,7 @@ export const colophon = {
   type: 'Set in Instrument Serif, Schibsted Grotesk and IBM Plex Mono.',
   build: 'Built with React and Vite.',
   privacy: 'No cookies, no analytics, no third-party fonts.',
-  note: 'Two projects documented in detail. Others are in progress and will be added as they are ready.',
+  note: 'Three projects documented in detail. Others are in progress and will be added as they are ready.',
 }
 
 export interface Post {

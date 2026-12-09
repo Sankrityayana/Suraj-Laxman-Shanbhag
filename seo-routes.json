@@ -1,61 +1,67 @@
 [
   {
     "path": "/",
-    "title": "Suraj Laxman Shanbhag — security engineer",
-    "description": "Detection engineering and security tooling. Two projects documented in detail, described honestly.",
+    "title": "Suraj Laxman Shanbhag \u2014 security engineer",
+    "description": "Detection engineering and security tooling. Three projects documented in detail, described honestly.",
     "image": "/og.png"
   },
   {
     "path": "/work",
-    "title": "Work — Suraj Laxman Shanbhag",
+    "title": "Work \u2014 Suraj Laxman Shanbhag",
     "description": "Security, machine learning and tooling projects, with the numbers that decided them.",
     "image": "/og.png"
   },
   {
     "path": "/work/one-attack-family",
-    "title": "One Attack Family — intrusion detection under a SOC alert budget — Machine learning project — Suraj Laxman Shanbhag",
-    "description": "A detector on 1.11M network flows that scores PR-AUC 0.998 — and catches exactly one attack family once you measure it at the number of alerts an analyst can actually read.",
+    "title": "One Attack Family \u2014 intrusion detection under a SOC alert budget \u2014 Machine learning project \u2014 Suraj Laxman Shanbhag",
+    "description": "A detector on 1.11M network flows that scores PR-AUC 0.998 \u2014 and catches exactly one attack family once you measure it at the number of alerts an analyst can actually read.",
     "image": "/og/one-attack-family.png"
   },
   {
     "path": "/work/sentinel-detection-lab",
-    "title": "Microsoft Sentinel Threat Detection & Incident Investigation Lab — Security project — Suraj Laxman Shanbhag",
+    "title": "Microsoft Sentinel Threat Detection & Incident Investigation Lab \u2014 Security project \u2014 Suraj Laxman Shanbhag",
     "description": "An Azure-based SOC lab: Windows security telemetry collected in Microsoft Sentinel, eight KQL hunting queries, three scheduled detections, and six investigations documented.",
     "image": "/og/sentinel-detection-lab.png"
   },
   {
+    "path": "/work/rag-from-scratch",
+    "title": "Build Your First RAG System From Scratch \u2014 Machine learning project \u2014 Suraj Laxman Shanbhag",
+    "description": "A document question-answering system built without a framework \u2014 chunking, TF-IDF, cosine search and a vector store written by hand \u2014 then evaluated on 13 questions, including the ones it is supposed to fail.",
+    "image": "/og.png"
+  },
+  {
     "path": "/about",
-    "title": "About Suraj Laxman Shanbhag — security engineer",
-    "description": "Suraj Laxman Shanbhag is a security engineer from Karwar, Karnataka — a 2026 B.Tech graduate of Presidency University, Bangalore — working on detection, incident investigation and applied machine learning for security.",
+    "title": "About Suraj Laxman Shanbhag \u2014 security engineer",
+    "description": "Suraj Laxman Shanbhag is a security engineer from Karwar, Karnataka \u2014 a 2026 B.Tech graduate of Presidency University, Bangalore \u2014 working on detection, incident investigation and applied machine learning for security.",
     "image": "/og.png"
   },
   {
     "path": "/experience",
-    "title": "Experience — Suraj Laxman Shanbhag",
+    "title": "Experience \u2014 Suraj Laxman Shanbhag",
     "description": "Professional and leadership experience, including NSS Unit Leader at Presidency University, Bengaluru.",
     "image": "/og.png"
   },
   {
     "path": "/research",
-    "title": "Research — Suraj Laxman Shanbhag",
-    "description": "Papers, preprints and write-ups. Nothing published yet — the shelf is honest about it.",
+    "title": "Research \u2014 Suraj Laxman Shanbhag",
+    "description": "Papers, preprints and write-ups. Nothing published yet \u2014 the shelf is honest about it.",
     "image": "/og.png"
   },
   {
     "path": "/contact",
-    "title": "Contact — Suraj Laxman Shanbhag",
+    "title": "Contact \u2014 Suraj Laxman Shanbhag",
     "description": "Email, GitHub, LinkedIn. Open to opportunities in security engineering, detection and applied machine learning.",
     "image": "/og.png"
   },
   {
     "path": "/blog",
-    "title": "Blog — Suraj Laxman Shanbhag",
+    "title": "Blog \u2014 Suraj Laxman Shanbhag",
     "description": "Notes on detection engineering, incident investigation and building security tools that explain themselves.",
     "image": "/og.png"
   },
   {
     "path": "/blog/documenting-the-analyst-decision",
-    "title": "Document the analyst decision, not just the alert — Suraj Laxman Shanbhag",
+    "title": "Document the analyst decision, not just the alert \u2014 Suraj Laxman Shanbhag",
     "description": "An alert says something fired. A case record says what the evidence supported, what it did not, and what a person decided to do about it.",
     "image": "/og.png"
   }

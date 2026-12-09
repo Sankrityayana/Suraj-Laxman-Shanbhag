@@ -20,7 +20,7 @@ export default function Work() {
       <PageHead
         eyebrow="Work"
         title={<>Detection work, documented end to end.</>}
-        lede="Two projects, both about what the evidence supports. The Sentinel lab is the fullest example of how I work: telemetry collected and verified, detections written and tuned, investigations recorded, and the limits of the evidence written down alongside the results. One Attack Family does the same for a detector — ranking 1.11M network flows and measuring what an analyst actually catches at a realistic alert budget. My other repositories are listed on the About page."
+        lede="Three projects, all about what the evidence supports. The Sentinel lab is the fullest example of how I work: telemetry collected and verified, detections written and tuned, investigations recorded, and the limits of the evidence written down alongside the results. One Attack Family does the same for a detector — ranking 1.11M network flows and measuring what an analyst actually catches at a realistic alert budget. The RAG system does it for retrieval: every stage written by hand, then measured on questions designed to fail. My other repositories are listed on the About page."
       />
 
       <section style={{ paddingBottom: 'clamp(40px, 6vw, 80px)' }}>
