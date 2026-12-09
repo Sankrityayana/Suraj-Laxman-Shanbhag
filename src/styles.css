@@ -1143,8 +1143,18 @@ p {
   body {
     font-size: 15px;
   }
+  /* The link pill is wider than a phone: wrap it onto its own row instead of overflowing. */
   .nav__inner {
-    height: 58px;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 0;
+  }
+  .nav__links {
+    width: 100%;
+    justify-content: center;
+    overflow-x: auto;
   }
   .nav__links a {
     padding: 6px 10px;
